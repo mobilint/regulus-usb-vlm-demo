@@ -1,0 +1,10 @@
+{
+  "people_overview": "请描述这张图片。",
+  "people_count": "图片中能看到多少人？",
+  "crossroad_overview": "请描述这个街道路口场景中发生了什么。",
+  "crossroad_traffic": "你看到了哪些车辆和道路状况？",
+  "suspicious_overview": "请描述这个场景和里面的人。",
+  "suspicious_reason": "这张图片里有没有看起来可疑或异常的地方？",
+  "fire_overview": "请描述图片中的火灾场景。",
+  "fire_risk": "有哪些迹象表明这个场景存在危险？"
+}

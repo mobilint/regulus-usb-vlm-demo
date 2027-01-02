@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type = Application
+Name = REGULUS USB VLM
+Icon = vlm-demo.png
+Exec = /usr/bin/env bash -lc 'cd "$HOME/regulus-usb-vlm-demo" && ./run.sh'
+Terminal = true

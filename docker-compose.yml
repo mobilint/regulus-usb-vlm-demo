@@ -1,0 +1,52 @@
+# You can add server-side setting whatever you want according to the
+# proper operation server side environment.
+#
+networks:
+  mblt_int:
+    external: true
+
+services:
+  regulus_usb_vlm_frontend:
+    build:
+      context: ./frontend
+      dockerfile: frontend.Dockerfile
+
+    hostname: regulus-usb-vlm-frontend
+
+    volumes:
+      - ./frontend:/app
+      - node_modules:/app/node_modules
+      - next:/app/.next
+
+    ports:
+      - 3000:3000
+
+    networks:
+      - mblt_int
+
+  regulus_usb_vlm_backend:
+    build:
+      context: ./backend
+      dockerfile: backend.Dockerfile
+
+    hostname: regulus-usb-vlm-backend
+
+    privileged: true
+
+    environment:
+      - HF_HUB_OFFLINE=1
+
+    volumes:
+      - ./backend/src:/src
+      - ${HOME}/.cache/huggingface:/root/.cache/huggingface
+      - /dev:/dev
+
+    ports:
+      - 5000:5000
+
+    networks:
+      - mblt_int
+
+volumes:
+  node_modules:
+  next:

@@ -1,0 +1,10 @@
+{
+  "people_overview": "Describe the image.",
+  "people_count": "How many people are visible in the image?",
+  "crossroad_overview": "Describe what is happening in this street scene.",
+  "crossroad_traffic": "What kinds of vehicles and road conditions do you see?",
+  "suspicious_overview": "Describe the scene and the people in it.",
+  "suspicious_reason": "Is there anything that looks suspicious or unusual in this image?",
+  "fire_overview": "Describe the fire scene in the image.",
+  "fire_risk": "What signs suggest this scene is dangerous?"
+}
